@@ -37,7 +37,7 @@ All examples are built around the same **streaming-platform project** as the res
 
 | # | Folder | Video topic | What you'll learn | Status |
 |:-:|---|---|---|:-:|
-| 1 | `Part_3_1_Control_Flow_Conditionals` | **Choosing a path with if, else and pattern matching** | Statements and blocks, braces vs indentation, `if` / `else if` / `else`, boolean-only conditions, `instanceof` pattern matching, strict subtypes, flow scoping | 🔜 |
+| 1 | `Part_3_1_Control_Flow_Conditionals` | **Choosing a path with if, else and pattern matching** | Statements and blocks, braces vs indentation, `if` / `else if` / `else`, boolean-only conditions, `instanceof` pattern matching, strict subtypes, flow scoping | ✅ |
 | 2 | `Part_3_2_Control_Flow_Conditionals` | *Coming soon* | | 🔜 |
 | 3 | `Part_3_3_Control_Flow_Conditionals` | *Coming soon* | | 🔜 |
 | 4 | `Part_3_4_Control_Flow_Conditionals` | *Coming soon* | | 🔜 |
