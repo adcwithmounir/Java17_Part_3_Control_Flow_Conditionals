@@ -40,7 +40,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 1 | `Part_3_1_Control_Flow_Conditionals` | **Choosing a path with if, else and pattern matching** | Statements and blocks, braces vs indentation, `if` / `else if` / `else`, boolean-only conditions, `instanceof` pattern matching, strict subtypes, flow scoping | ✅ |
 | 2 | `Part_3_2_Control_Flow_Conditionals` | **One value, many paths with switch** | `switch` statements, combined `case` values, `break` and fall through, allowed types, constant case values, switch expressions with arrows, `yield`, semicolons, exhaustive branches | ✅ |
 | 3 | `Part_3_3_Control_Flow_Conditionals` | **Looping until the condition says stop** | `while` loops, conditions with two tests, zero iterations, `do/while` loops (at least once, final semicolon), infinite loops, loop bodies without braces | ✅ |
-| 4 | `Part_3_4_Control_Flow_Conditionals` | *Coming soon* | | 🔜 |
+| 4 | `Part_3_4_Control_Flow_Conditionals` | **From counters to collections with for loops** | Basic `for` loops (initialization, condition, update), order of execution, counting backward, header scope, `for ( ; ; )`, several variables in the header, changing the counter, `for-each` over arrays and `Iterable` | ✅ |
 | 5 | `Part_3_5_Control_Flow_Conditionals` | *Coming soon* | | 🔜 |
 | 6 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
 
